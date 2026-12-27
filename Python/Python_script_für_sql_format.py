@@ -1,5 +1,5 @@
-input_file = r"C:\Users\Phili\Desktop\WEITERBILDUNG_DATA_ANALYST\SFC Modul 2 Tagesaufgaben\SQL_Tag_30_Ende_AbschlussProjekt_SQL\Projekt_Quelldaten_Steam\friends.csv"
-output_file = r"C:\Users\Phili\Desktop\WEITERBILDUNG_DATA_ANALYST\SFC Modul 2 Tagesaufgaben\SQL_Tag_30_Ende_AbschlussProjekt_SQL\Projekt_Quelldaten_Steam\friends_fixed.csv"
+input_file = r"Data Path"
+output_file = r"Data Path"
 
 with open(input_file, "r", encoding="utf-8") as infile, \
      open(output_file, "w", encoding="utf-8") as outfile:
