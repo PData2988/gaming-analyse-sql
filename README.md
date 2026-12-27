@@ -6,6 +6,8 @@ Abschlussprojekt im Modul SQL der Weiterbildung zum Data Analyst (April 2026) ·
 
 ![Spieler pro Plattform](docs/bilder/02_spieler_pro_plattform.png)
 
+📄 [Abschlusspräsentation (PDF)](docs/Gaming_Profiles_Praesentation.pdf)
+
 ---
 
 ## Fragestellung
